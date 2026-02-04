@@ -19,6 +19,6 @@ HTML / CSS / JavaScript
 
 ## Project Screenshots:
 
-<img width="536" height="434" alt="Screenshot 2026-02-02 141459" src="https://github.com/user-attachments/assets/afb13ebb-e8ff-4372-a385-fe67bbc11ab0" />
+<img width="486" height="656" alt="Screenshot 2026-02-05 010815" src="https://github.com/user-attachments/assets/bd672add-461e-4761-8aa8-57d4f2665ebb" />
 
 <img width="536" height="434" alt="Screenshot 2026-02-02 141520" src="https://github.com/user-attachments/assets/14cebdbe-1204-4c9d-b709-8aad9bc0200b" />
